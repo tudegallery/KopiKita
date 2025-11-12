@@ -1,0 +1,11 @@
+--- Hasil Evaluasi (2025-11-12 21:48:25) ---
+
+Nama: Tude | Nilai: 90 | Status: Excellent
+Nama: Ayu | Nilai: 72 | Status: Good
+Nama: Bima | Nilai: 65 | Status: Remedial
+Nama: Made | Nilai: 55 | Status: Remedial
+Nama: Gita | Nilai: 83 | Status: Good
+
+Rata-rata: 73.00
+Nilai Tertinggi: 90
+Nilai Terendah: 55
