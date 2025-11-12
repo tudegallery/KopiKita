@@ -4,9 +4,6 @@ import os
 
 DB_FILE = "students.json"
 
-# ------------------------------
-# UTILITIES
-# ------------------------------
 def load_data():
     """Load JSON data dari file, return list kosong jika belum ada."""
     if os.path.exists(DB_FILE):
@@ -23,9 +20,6 @@ def save_data(data):
     with open(DB_FILE, "w") as f:
         json.dump(data, f, indent=4)
 
-# ------------------------------
-# CRUD FUNCTIONS
-# ------------------------------
 def generate_id(data):
     """Generate ID unik berdasarkan data terakhir."""
     if not data:
@@ -69,15 +63,12 @@ def delete_student(data):
         if found:
             data.remove(found)
             save_data(data)
-            print(f"🗑️ Data '{found['name']}' berhasil dihapus!")
+            print(f"Data '{found['name']}' berhasil dihapus!")
         else:
-            print("❌ ID tidak ditemukan.")
+            print("ID tidak ditemukan.")
     except ValueError:
-        print("⚠️ Masukkan ID berupa angka.")
+        print("Masukkan ID berupa angka.")
 
-# ------------------------------
-# MAIN PROGRAM LOOP
-# ------------------------------
 def main():
     data = load_data()
 
@@ -96,10 +87,10 @@ def main():
         elif choice == "3":
             delete_student(data)
         elif choice == "4":
-            print("🚪 Keluar program...")
+            print("Keluar program")
             break
         else:
-            print("⚠️ Pilihan tidak valid!")
+            print("Pilihan tidak valid!")
 
 if __name__ == "__main__":
     main()
