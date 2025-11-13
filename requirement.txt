@@ -1,0 +1,15 @@
+# Core Data Handling
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Visualization & Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+matplotlib>=3.8.0
+
+# Database (optional)
+sqlalchemy>=2.0.20
+psycopg2-binary>=2.9.8
+
+# Utilities
+python-dotenv>=1.0.0
